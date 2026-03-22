@@ -1,3 +1,3 @@
-roslaunch vid_slam_estimator vid_slam_rviz.launch
+Todo： Compilation and usage instructions, along with dataset links, will be updated later...
 
-roslaunch vid_slam_estimator VID_holoocean_S01.launch
+
