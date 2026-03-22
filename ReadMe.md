@@ -1,0 +1,3 @@
+roslaunch vid_slam_estimator vid_slam_rviz.launch
+
+roslaunch vid_slam_estimator VID_holoocean_S01.launch

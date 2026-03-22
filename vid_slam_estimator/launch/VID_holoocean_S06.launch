@@ -1,0 +1,23 @@
+<launch>
+    <arg name="config_path" default = "$(find feature_tracker)/../underwater_slam_config/VID_holoocean_S06_config.yaml" />
+	  <arg name="vid_slam_path" default = "$(find feature_tracker)/../" />
+    
+    <node name="feature_tracker" pkg="feature_tracker" type="feature_tracker" output="log">
+        <param name="config_file" type="string" value="$(arg config_path)" />
+        <param name="vid_slam_folder" type="string" value="$(arg vid_slam_path)" />
+    </node>
+
+    <node name="vid_slam_estimator" pkg="vid_slam_estimator" type="vid_slam_estimator" output="screen">
+       <param name="config_file" type="string" value="$(arg config_path)" />
+       <param name="vid_slam_folder" type="string" value="$(arg vid_slam_path)" />
+    </node>
+
+    <node name="pose_graph" pkg="pose_graph" type="pose_graph" output="screen">
+        <param name="config_file" type="string" value="$(arg config_path)" />
+        <param name="visualization_shift_x" type="int" value="0" />
+        <param name="visualization_shift_y" type="int" value="0" />
+        <param name="skip_cnt" type="int" value="0" />
+        <param name="skip_dis" type="double" value="0" />
+    </node>
+
+</launch>
