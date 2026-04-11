@@ -54,7 +54,7 @@ password:
 yw33
 ```
 
-Note: We only provide a subset of the bag file examples for each trajectory (for other trajectories, please contact us for access). However, we provide the raw sensor data and corresponding ground-truth trajectories for all paths. Using these raw datasets, you can easily construct bag files in ROS or MATLAB.
+Note: We only provide the ROS bag file of the first trajectory for each scenario, to allow users to quickly get started. However, we provide the raw sensor data and corresponding ground-truth trajectories for all paths. Using these raw datasets, you can easily construct rosbag files in ROS or MATLAB.
 
 Important: In this implementation, DVL measurements are packaged using the IMU sensor data format:
 
