@@ -4,6 +4,20 @@ VID-SLAM is a robust underwater SLAM algorithm that tightly integrates Visual-In
 
 If you encounter any issues while running our project, you are welcome to leave a question in the Q&A section of this repository.
 
+If our project contributes to your research, we would greatly appreciate it if you could cite our paper:
+
+@ARTICLE{11455162,
+  author={Wu, Chang and Song, Ziwei and Li, Qiyan and Ming, Lang and Li, Qiucen and Luo, Junhai},
+  journal={IEEE Internet of Things Journal}, 
+  title={VID-SLAM: A Robust Visual–Inertial–DVL Tightly Coupled Localization Method for Underwater Robots}, 
+  year={2026},
+  volume={13},
+  number={11},
+  pages={25016-25033},
+  keywords={Simultaneous localization and mapping;Location awareness;Visualization;Robot sensing systems;Sonar;Accuracy;Feature extraction;Sonar measurements;Robustness;Point cloud compression;Doppler velocity log (DVL);sensor fusion;simultaneous localization and mapping (SLAM);underwater robot localization;visual–inertial–DVL SLAM},
+  doi={10.1109/JIOT.2026.3677198}}
+
+
 ## 1.Demo Videos
 You can watch examples of the algorithm in action through the following links:
 
